@@ -271,7 +271,11 @@ major version, only deprecated.
 
 **R3 — Evidence event types (v0.1):** `tool_call`, `tool_denied`,
 `path_jail_violation`, `budget_exceeded`, `cross_project_access`,
-`rate_limited`, `security_violation`, `role_changed`, `secret_detected`.
+`rate_limited`, `security_violation`, `role_changed`, `secret_detected`,
+`agent_registered`, `agent_suspended`, `agent_resumed`,
+`agent_decommissioned` (agent identity lifecycle — every registered
+agent identity has a human owner; suspension and decommissioning MUST be
+recorded in the evidence chain).
 
 **R4 — Event types (v0.1):** `tool_call`, `agent_action`,
 `knowledge_update`, `budget_warning`, `budget_exhausted`,
